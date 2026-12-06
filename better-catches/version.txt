@@ -1,3 +1,4 @@
 minecraft-mod: better-catches <更好的渔获>
 
 better-catches-1.20.1-fabric-1.2.0.jar   ---- >  完整版  有游戏平衡 更长的上鱼时间
+better-catches-1.20.1-fabric-1.2.4.jar   ---- >  完整版  最新版

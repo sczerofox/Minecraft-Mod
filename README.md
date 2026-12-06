@@ -12,9 +12,11 @@
 
 | 模组 | 中文名 | 版本 | 文件 |
 | --- | --- | --- | --- |
-| [better-catches](better-catches) | 更好的渔获 | 1.20.1-fabric-1.2.0 | `better-catches-1.20.1-fabric-1.2.0.jar` |
-| [better-recipes](better-recipes) | 更好的配方 | 1.20.1-fabric-1.1.7 | `better-recipes-1.20.1-fabric-1.1.7.jar` |
-| [uncrafting-table](uncrafting-table) | 拆解台 | 1.20.1-fabric-1.2.3 | `uncrafting-table-1.20.1-fabric-1.2.3.jar` |
+| [better-catches](better-catches) | 更好的渔获 | 1.20.1-fabric-1.2.4 | `better-catches-1.20.1-fabric-1.2.4.jar` |
+| [better-recipes](better-recipes) | 更好的配方 | 1.20.1-fabric-1.1.8 | `better-recipes-1.20.1-fabric-1.1.8.jar` |
+| [uncrafting-table](uncrafting-table) | 拆解台 | 1.20.1-fabric-1.2.5 | `uncrafting-table-1.20.1-fabric-1.2.5.jar` |
+
+上表为 **v1.1.0** 发行版包含的最新构建；各模组目录下同时保留历史版本，方便回退。
 
 三个模组均为 **Fabric** 模组，面向 **Minecraft 1.20.1**，且都经过一定程度的游戏平衡调整。
 
@@ -41,15 +43,15 @@
 
 > More resources, better catches! —— 更多资源，更好的渔获！
 
-为钓鱼玩法增加了一整套「捕鱼笼」体系，并调整了原版钓鱼的节奏，让挂机捕鱼更有收益。
+以「捕鱼笼」为核心的钓鱼扩展：放置捕鱼笼后即可自动捕鱼，产出受所处环境与放入的饵料影响。
 
 **主要内容**
 
 - **捕鱼笼（Fish Trap）**：可放置的方块，拥有独立 GUI、饵料槽位与掉落物逻辑，依据所处环境与饵料决定渔获。
-- **蠕虫（Worm）**：新的生物，会钻入方块/苔藓中，可用于制作饵料。
-- **饵料（Bait）** 与 **蠕虫饵料（Worm Bait）**：放入捕鱼笼以提升渔获。
-- 更长的上鱼时间等平衡性调整，避免收益过高。
+- **饵料（Bait）**：放入捕鱼笼以提升渔获，也可用作物与骨粉合成。
+- 对原版钓鱼节奏与产出做了平衡调整，避免收益过高。
 - 完整的中英文文本（`zh_cn` / `en_us`）。
+- 自 **1.2.4** 起精简玩法，移除蠕虫与蠕虫饵料，聚焦捕鱼笼与饵料体系。
 
 **关键配方**
 
@@ -57,13 +59,12 @@
 | --- | --- |
 | 捕鱼笼 | 木棍 ×4 + 线 ×4 + 铁锭 ×1 |
 | 饵料 ×2 | 骨粉 ×4 + 饵料原料 ×4（胡萝卜/马铃薯/甜菜根/发光浆果/甜浆果）+ 面包 ×1 |
-| 蠕虫饵料 ×2 | 骨粉 ×4 + 饵料原料 ×4 + 蠕虫 ×1 |
 
 ### 更好的配方 · better-recipes
 
 > You can have a better recipes! —— 拥有更好的配方！
 
-新增 18 个更贴近原版、更实用的合成与烧炼配方，减少「有材料却做不出」的尴尬。
+新增 23 个更贴近原版、更实用的合成与烧炼配方，减少「有材料却做不出」的尴尬。
 
 **新增配方**
 
@@ -83,6 +84,11 @@
 | 线 ×2 | 羽毛 ×3 |
 | 小麦 | 小麦种子 ×9 |
 | 下界合金升级模板 | 钻石 ×7 + 下界合金锭 ×1 + 下界岩 ×1 |
+| 开裂的铁砧 | 铁块 ×2 + 铁锭 ×4 |
+| 损坏的铁砧 | 铁块 ×1 + 铁锭 ×4 |
+| 铁马铠 | 铁锭 ×7 |
+| 金马铠 | 金锭 ×7 |
+| 钻石马铠 | 钻石 ×7 |
 
 ### 拆解台 · uncrafting-table
 
@@ -95,6 +101,7 @@
 - **拆解台（Uncrafting Table）**：工作台风格的方块，拥有独立 GUI。
 - 按原配方逆向拆解，返还材料，并可通过「上一个 / 下一个配方」按钮在多个可用配方间切换。
 - 拆解需要消耗**经验值**，界面会显示具体消耗（`消耗经验: N 点`），以维持游戏平衡。
+- **1.2.5** 为体验优化版本，操作更顺手。
 - 完整的中英文文本（`zh_cn` / `en_us`）。
 
 **关键配方**
@@ -108,18 +115,33 @@
 ```text
 Minecraft-Mod/
 ├── better-catches/          # 更好的渔获
-│   ├── better-catches-1.20.1-fabric-1.2.0.jar
+│   ├── better-catches-1.20.1-fabric-1.2.4.jar   # 最新
+│   ├── better-catches-1.20.1-fabric-1.2.0.jar   # 历史版本
 │   └── version.txt
 ├── better-recipes/          # 更好的配方
-│   ├── better-recipes-1.20.1-fabric-1.1.7.jar
+│   ├── better-recipes-1.20.1-fabric-1.1.8.jar   # 最新
+│   ├── better-recipes-1.20.1-fabric-1.1.7.jar   # 历史版本
 │   └── version.txt
 ├── uncrafting-table/        # 拆解台
-│   ├── uncrafting-table-1.20.1-fabric-1.2.3.jar
+│   ├── uncrafting-table-1.20.1-fabric-1.2.5.jar # 最新
+│   ├── uncrafting-table-1.20.1-fabric-1.2.3.jar # 历史版本
 │   └── version.txt
 └── README.md
 ```
 
-每个模组目录下的 `version.txt` 记录了该模组的简介与当前发布文件。
+每个模组目录下的 `version.txt` 记录了该模组的简介与发布文件，历史构建会保留在仓库中。
+
+## 更新日志
+
+### v1.1.0（2026-12-07）
+
+- **更好的渔获 1.2.4**：精简玩法，移除蠕虫与蠕虫饵料，聚焦捕鱼笼与饵料体系。
+- **更好的配方 1.1.8**：新增开裂/损坏铁砧、铁/金/钻石马铠共 5 个配方，配方总数达到 23 个。
+- **拆解台 1.2.5**：体验优化版本，操作更顺手。
+
+### v1.0.0（2026-12-05）
+
+- 首次正式发布，包含更好的渔获 1.2.0、更好的配方 1.1.7、拆解台 1.2.3。
 
 ## 分支说明
 
@@ -133,7 +155,7 @@ Minecraft-Mod/
 ## 下载
 
 - 最新版本与历史版本请前往 [Releases](https://github.com/sczerofox/Minecraft-Mod/releases) 页面下载。
-- 当前发行版：**v1.0.0**
+- 当前发行版：**v1.1.0**
 
 ## 许可证
 

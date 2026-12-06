@@ -1,3 +1,4 @@
 minecraft-mod: better-recipes <更好的配方>
 
 better-recipes-1.20.1-fabric-1.1.7.jar   ---- >  完整版  有游戏平衡 更贴近原版的配方
+better-recipes-1.20.1-fabric-1.1.8.jar   ---- >  完整版  添加铁砧扩展配方和马铠扩展配方
